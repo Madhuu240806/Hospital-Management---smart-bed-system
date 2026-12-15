@@ -1,4 +1,4 @@
-"""Fills the database with a demo hospital.
+﻿"""Fills the database with a demo hospital.
 
 Run from the project folder:
     python -m scripts.seed            # adds demo data (only if DB is empty)
@@ -16,7 +16,7 @@ from app.models import (
 )
 from app.security import hash_password
 
-DEMO_PASSWORD = "demo123"
+DEMO_PASSWORD = __import__("os").environ.get("SEED_PASSWORD", "demo123")
 
 # name, floor, zone colour, rooms, beds per room, directions
 WARDS = [
