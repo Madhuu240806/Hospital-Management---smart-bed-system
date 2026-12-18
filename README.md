@@ -2,7 +2,15 @@ Smart Hospital Bed Management System
 
 AI-assisted bed management for government hospitals. One database, two portals: a staff portal (registration, triage, live bed board, ward round) and a family portal (where is my patient, and what has the doctor said).
 
-Live demo: https://smart-bed-app.onrender.com (Free hosting: the first page load after a quiet period can take up to a minute while the server wakes up.)
+Live demo: https://smart-bed-app.onrender.com (Free hosting: the first page load after a quiet period can take up to a minute while the server wakes up.) 
+
+<img width="960" height="410" alt="image" src="https://github.com/user-attachments/assets/83c7b0cf-c993-4eb4-b85f-1fb5fa3e1fd6" />
+
+<img width="960" height="417" alt="image" src="https://github.com/user-attachments/assets/e0f9a4bb-d432-4255-8461-84ed065d653b" />
+
+<img width="960" height="406" alt="image" src="https://github.com/user-attachments/assets/57af2f08-d006-4edd-b6f6-19309cba3fe9" />
+
+
 
 Why this project
 
