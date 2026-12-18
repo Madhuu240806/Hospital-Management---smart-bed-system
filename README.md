@@ -89,4 +89,4 @@ Phase 2: a risk model (scikit-learn) trained on public or synthetic data, report
 Phase 3, if time allows: digital prescription and a QR navigation map
 Important
 
-This is a student project built for learning. It is not a medical device, it has not been clinically validated, and it must not be used to make real patient decisions.
+This is a student project built for learning. It is not a medical device, it has not been clinically validated, and it must not be used to make real patient decisions. 
